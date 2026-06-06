@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Digital content project thumbnail</title>
+  <desc id="desc">Digital content creation layout illustration.</desc>
+  <rect width="960" height="600" fill="#f6fbf8"/>
+  <rect x="130" y="92" width="700" height="416" rx="30" fill="#ffffff" stroke="#dce7e1" stroke-width="3"/>
+  <rect x="184" y="146" width="308" height="228" rx="22" fill="#e8f4ee"/>
+  <rect x="532" y="146" width="244" height="52" rx="12" fill="#173d2e"/>
+  <rect x="532" y="230" width="244" height="28" rx="14" fill="#dce7e1"/>
+  <rect x="532" y="286" width="184" height="28" rx="14" fill="#dce7e1"/>
+  <rect x="532" y="342" width="214" height="28" rx="14" fill="#dce7e1"/>
+  <circle cx="260" cy="232" r="44" fill="#f0b84f"/>
+  <path d="M214 336 292 276l52 42 58-76 58 94H214Z" fill="#2d7b58"/>
+  <path d="M192 430h380M192 464h252" stroke="#2d7b58" stroke-width="14" stroke-linecap="round" opacity="0.42"/>
+</svg>

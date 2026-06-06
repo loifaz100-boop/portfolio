@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Collaboration project thumbnail</title>
+  <desc id="desc">Digital collaboration workspace illustration.</desc>
+  <rect width="960" height="600" fill="#f6fbf8"/>
+  <rect x="112" y="96" width="736" height="408" rx="32" fill="#ffffff" stroke="#dce7e1" stroke-width="3"/>
+  <rect x="178" y="152" width="270" height="176" rx="16" fill="#e8f4ee"/>
+  <rect x="506" y="152" width="274" height="176" rx="16" fill="#dfeef8"/>
+  <rect x="178" y="368" width="602" height="58" rx="16" fill="#173d2e"/>
+  <circle cx="252" cy="234" r="38" fill="#2d7b58"/>
+  <circle cx="364" cy="234" r="38" fill="#f0b84f"/>
+  <circle cx="604" cy="234" r="38" fill="#2d7b58"/>
+  <circle cx="716" cy="234" r="38" fill="#173d2e"/>
+  <path d="M290 234h26M642 234h28M452 240h54" stroke="#10291f" stroke-width="12" stroke-linecap="round" opacity="0.45"/>
+  <path d="M238 398h420" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M238 398h244" stroke="#f0b84f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M144 454h92M730 118h96" stroke="#2d7b58" stroke-width="14" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">AI project thumbnail</title>
+  <desc id="desc">Artificial intelligence concept with connected nodes.</desc>
+  <rect width="960" height="600" fill="#f6fbf8"/>
+  <rect x="80" y="78" width="800" height="444" rx="32" fill="#ffffff" stroke="#dce7e1" stroke-width="3"/>
+  <circle cx="480" cy="286" r="116" fill="#e8f4ee"/>
+  <circle cx="480" cy="286" r="62" fill="#173d2e"/>
+  <text x="480" y="303" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">AI</text>
+  <g fill="#2d7b58">
+    <circle cx="274" cy="166" r="28"/>
+    <circle cx="710" cy="190" r="28"/>
+    <circle cx="244" cy="390" r="28"/>
+    <circle cx="710" cy="402" r="28"/>
+    <circle cx="480" cy="122" r="24"/>
+  </g>
+  <g stroke="#2d7b58" stroke-width="8" stroke-linecap="round" opacity="0.55">
+    <path d="M300 178 426 250"/>
+    <path d="M684 202 536 250"/>
+    <path d="M272 382 424 324"/>
+    <path d="M684 392 536 326"/>
+    <path d="M480 146v110"/>
+  </g>
+  <path d="M132 480h200M626 104h128" stroke="#f0b84f" stroke-width="16" stroke-linecap="round"/>
+</svg>

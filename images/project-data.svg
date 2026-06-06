@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Data project thumbnail</title>
+  <desc id="desc">Data search and analysis dashboard illustration.</desc>
+  <rect width="960" height="600" fill="#f6fbf8"/>
+  <rect x="128" y="92" width="704" height="416" rx="30" fill="#ffffff" stroke="#dce7e1" stroke-width="3"/>
+  <rect x="186" y="148" width="592" height="70" rx="20" fill="#e8f4ee"/>
+  <circle cx="236" cy="183" r="20" fill="#2d7b58"/>
+  <path d="m250 198 28 28" stroke="#2d7b58" stroke-width="12" stroke-linecap="round"/>
+  <path d="M328 183h292" stroke="#173d2e" stroke-width="14" stroke-linecap="round" opacity="0.75"/>
+  <rect x="186" y="278" width="120" height="152" rx="14" fill="#2d7b58"/>
+  <rect x="352" y="236" width="120" height="194" rx="14" fill="#173d2e"/>
+  <rect x="518" y="314" width="120" height="116" rx="14" fill="#f0b84f"/>
+  <path d="M188 464h496" stroke="#dce7e1" stroke-width="12" stroke-linecap="round"/>
+  <path d="M688 278h54M688 326h86M688 374h66" stroke="#2d7b58" stroke-width="12" stroke-linecap="round" opacity="0.55"/>
+</svg>

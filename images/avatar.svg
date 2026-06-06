@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Avatar Tăng Xuân Lợi</title>
+  <desc id="desc">Avatar chữ viết tắt TXL theo phong cách portfolio hiện đại.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8f4ee"/>
+      <stop offset="1" stop-color="#dfeef8"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#10291f"/>
+      <stop offset="1" stop-color="#2d7b58"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#10291f" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="500" cy="136" r="78" fill="#f0b84f" opacity="0.9"/>
+  <circle cx="124" cy="506" r="84" fill="#2d7b58" opacity="0.14"/>
+  <path d="M112 164h88M112 206h58M462 456h76M438 494h112" stroke="#2d7b58" stroke-width="16" stroke-linecap="round" opacity="0.42"/>
+
+  <rect x="118" y="116" width="404" height="408" rx="44" fill="#ffffff" opacity="0.8"/>
+  <g filter="url(#shadow)">
+    <circle cx="320" cy="306" r="162" fill="url(#mark)"/>
+    <circle cx="320" cy="306" r="132" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.28"/>
+  </g>
+
+  <text x="320" y="294" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="92" font-weight="900" fill="#ffffff" letter-spacing="2">TXL</text>
+  <text x="320" y="364" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#e8f4ee">PORTFOLIO</text>
+  <path d="M246 398h148" stroke="#f0b84f" stroke-width="12" stroke-linecap="round"/>
+</svg>

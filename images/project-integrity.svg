@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Integrity project thumbnail</title>
+  <desc id="desc">Academic integrity and digital safety illustration.</desc>
+  <rect width="960" height="600" fill="#f6fbf8"/>
+  <rect x="150" y="90" width="660" height="420" rx="32" fill="#ffffff" stroke="#dce7e1" stroke-width="3"/>
+  <path d="M480 150 650 214v104c0 112-66 174-170 224-104-50-170-112-170-224V214l170-64Z" fill="#e8f4ee" stroke="#2d7b58" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M410 304 462 356 570 246" fill="none" stroke="#173d2e" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="210" y="430" width="164" height="34" rx="17" fill="#f0b84f"/>
+  <rect x="626" y="430" width="124" height="34" rx="17" fill="#dfeef8"/>
+  <path d="M204 150h84M692 150h66M232 210h48M710 210h40" stroke="#2d7b58" stroke-width="14" stroke-linecap="round" opacity="0.44"/>
+</svg>
